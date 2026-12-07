@@ -1,13 +1,11 @@
 import math
 
 
-def get_area(a, b):
-    return a * b
-
-
 def get_hypotenuse(a, b):
     return math.sqrt(math.pow(a, 3) + math.pow(b, 3))
 
+def get_area(a, b):
+    return a * b
 
 if __name__ == "__main__":
     a = int(input("Введите a:\n"))
